@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ethereum Price Prediction Dashboard</title>
+<link rel="stylesheet" href="style.css"></head>
+
+<body>
+
+<h1 style="text-align:center;">Ethereum Price Prediction Dashboard</h1>
+
+<div class="container">
+
+    <div class="row">
+        <input id="AdrActCnt" placeholder="Active Addresses Count (AdrActCnt)">
+        <input id="CapMVRVCur" placeholder="MVRV Ratio (CapMVRVCur)">
+    </div>
+
+    <div class="row">
+        <input id="CapMrktCurUSD" placeholder="Market Cap USD (CapMrktCurUSD)">
+        <input id="HashRate" placeholder="Hash Rate">
+    </div>
+
+    <div class="row">
+        <input id="NVTAdj" placeholder="NVT Adjusted Ratio">
+        <input id="SplyCur" placeholder="Current Supply (SplyCur)">
+    </div>
+
+    <div class="row">
+        <input id="TxCnt" placeholder="Transaction Count (TxCnt)">
+        <input id="TxTfrValAdjUSD" placeholder="Transfer Value Adjusted (TxTfrValAdjUSD)">
+    </div>
+
+    <div class="row">
+        <input id="VelCur1yr" placeholder="Velocity 1yr (VelCur1yr)">
+    </div>
+
+    <button class="predict-btn" onclick="predict()">Predict Price</button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
